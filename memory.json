@@ -1,0 +1,683 @@
+{
+  "sessions": [
+    {
+      "timestamp": "2026-05-31T23:02:30.999175",
+      "delivery_order": [
+        "strawberry",
+        "tomato",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "strawberry",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 1,
+        "rainy": 2,
+        "windy": 2,
+        "stormy": 2,
+        "sunny": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "cloudy",
+        "greenhollow": "rainy",
+        "riverdale": "windy",
+        "oakvale": "windy",
+        "pinecrest": "rainy",
+        "mapleton": "rainy",
+        "willowcreek": "sunny",
+        "stoneridge": "stormy",
+        "meadowview": "stormy",
+        "harborpoint": "windy"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:17.605419",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:52.129864",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:53.550217",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:54.768642",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:56.177060",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:57.497373",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:03:58.961653",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:04:00.306971",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:04:01.867375",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:04:03.230262",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:04:04.670868",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:05:03.147725",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:07:44.069811",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    },
+    {
+      "timestamp": "2026-05-31T23:11:51.468860",
+      "delivery_order": [
+        "tomato",
+        "strawberry",
+        "lettuce",
+        "corn",
+        "wheat",
+        "apple",
+        "carrot",
+        "potato"
+      ],
+      "first_crop": "tomato",
+      "reward": 100.0,
+      "total_distance_km": 498.0,
+      "disruption_found": false,
+      "disrupted_crops": [],
+      "critical_crops": [
+        "tomato",
+        "strawberry",
+        "lettuce"
+      ],
+      "village_disruptions": {},
+      "weather_impacts": {
+        "cloudy": 2,
+        "foggy": 2,
+        "hot": 3,
+        "rainy": 1
+      },
+      "crop_spoilage_events": {},
+      "weather": {
+        "northfield": "foggy",
+        "greenhollow": "cloudy",
+        "riverdale": "hot",
+        "oakvale": "rainy",
+        "pinecrest": "hot",
+        "mapleton": "sunny",
+        "willowcreek": "foggy",
+        "stoneridge": "cloudy",
+        "meadowview": "hot",
+        "harborpoint": "hot"
+      },
+      "method": "heuristic"
+    }
+  ],
+  "lessons": [
+    "TOMATO hit critical spoilage — prioritize earlier next time",
+    "STRAWBERRY hit critical spoilage — prioritize earlier next time",
+    "LETTUCE hit critical spoilage — prioritize earlier next time",
+    "High score (100.0) via heuristic — approach reinforced"
+  ],
+  "village_risk": {},
+  "weather_risk": {
+    "cloudy": 121.516,
+    "rainy": 71.342,
+    "windy": 14.11,
+    "stormy": 14.11,
+    "sunny": 7.053,
+    "foggy": 114.46,
+    "hot": 171.693
+  },
+  "crop_risk": {},
+  "total_runs": 15
+}
